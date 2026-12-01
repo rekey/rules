@@ -8,6 +8,7 @@ DOMAIN-SUFFIX,gitbook.com
 DOMAIN-SUFFIX,gitbook.io
 DOMAIN-SUFFIX,gitee.com
 DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,giteeusercontent.com
 DOMAIN-SUFFIX,copilot-proxy.githubusercontent.com
 DOMAIN-SUFFIX,copilot-workspace.githubnext.com
 DOMAIN-SUFFIX,production-copilot-host-westus.webpubsub.azure.com
