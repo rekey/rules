@@ -47,7 +47,6 @@ domain:api.viu.now.com
 domain:apkmirror.disqus.com
 domain:apl-hamivideo.cdn.hinet.net
 domain:apple-tv-plus-press.apple.com
-domain:apple.com.akadns.net
 domain:appleworldwidedeveloper.hb-api.omtrdc.net
 domain:appleworldwidedeveloper.sc.omtrdc.net
 domain:appsgenaiserver-pa.clients.google.com
@@ -99,7 +98,6 @@ domain:clients1.google.com
 domain:cloudaicompanion.googleapis.com
 domain:cloudcode-pa.googleapis.com
 domain:cloudsync-prod.s3.amazonaws.com
-domain:configuration-lb.ls-apple.com.akadns.net
 domain:copilot-proxy.githubusercontent.com
 domain:copilot-telemetry-service.githubusercontent.com
 domain:copilot-telemetry.githubusercontent.com
@@ -412,7 +410,6 @@ domain:psg-int-eastus.cloudapp.net
 domain:pubg1.battleye.com
 domain:public-us-pingsx.api.clonoth.com
 domain:publicca.googleapis.com
-domain:push-apple.com.akadns.net
 domain:pvr-hamivideo.cdn.hinet.net
 domain:q676790b.pmhcjk.com
 domain:qualcomm.sc.omtrdc.net
@@ -765,7 +762,6 @@ domain:wwis-dubc1-vip96.adobe.com
 domain:wwis-dubc1-vip97.adobe.com
 domain:wwis-dubc1-vip98.adobe.com
 domain:wwis-dubc1-vip99.adobe.com
-domain:www-cdn.icloud.com.akadns.net
 domain:www.microsoft.com
 domain:www.quora.com.cdn.cloudflare.net
 domain:xtls.github.io
