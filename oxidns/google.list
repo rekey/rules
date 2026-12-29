@@ -139,6 +139,7 @@ domain:notebooklm.google
 domain:notebooklm.google.com
 domain:opal.google
 domain:opal.google.com
+domain:stitch.google.com
 domain:stitch.withgoogle.com
 domain:aicode.clients.google.com
 domain:aicode.clients6.google.com
@@ -169,6 +170,7 @@ domain:notebooklm-pa.googleapis.com
 domain:notebooklm.googleapis.com
 domain:proactivebackend-pa.googleapis.com
 domain:robinfrontend-pa.googleapis.com
+domain:stitch.googleapis.com
 domain:webchannel-alkalimakersuite-pa.clients.google.com
 domain:webchannel-alkalimakersuite-pa.clients6.google.com
 domain:googleplay.com
@@ -948,11 +950,16 @@ domain:youtube.co.hu
 domain:youtube.co.id
 domain:youtube.co.il
 domain:youtube.co.in
+domain:youtube.co.it
 domain:youtube.co.jp
 domain:youtube.co.ke
 domain:youtube.co.kr
 domain:youtube.co.ma
+domain:youtube.co.me
+domain:youtube.co.ni
+domain:youtube.co.nl
 domain:youtube.co.nz
+domain:youtube.co.rs
 domain:youtube.co.th
 domain:youtube.co.tz
 domain:youtube.co.ug
@@ -970,6 +977,7 @@ domain:youtube.com.bo
 domain:youtube.com.br
 domain:youtube.com.by
 domain:youtube.com.co
+domain:youtube.com.cy
 domain:youtube.com.do
 domain:youtube.com.ec
 domain:youtube.com.ee
@@ -983,6 +991,7 @@ domain:youtube.com.hn
 domain:youtube.com.hr
 domain:youtube.com.jm
 domain:youtube.com.jo
+domain:youtube.com.kh
 domain:youtube.com.kw
 domain:youtube.com.lb
 domain:youtube.com.lv
@@ -1015,6 +1024,7 @@ domain:youtube.cr
 domain:youtube.cz
 domain:youtube.de
 domain:youtube.dk
+domain:youtube.ec
 domain:youtube.ee
 domain:youtube.es
 domain:youtube.fi
@@ -1023,8 +1033,10 @@ domain:youtube.ge
 domain:youtube.gr
 domain:youtube.gt
 domain:youtube.hk
+domain:youtube.hn
 domain:youtube.hr
 domain:youtube.hu
+domain:youtube.id
 domain:youtube.ie
 domain:youtube.in
 domain:youtube.iq
@@ -1035,6 +1047,7 @@ domain:youtube.jp
 domain:youtube.kr
 domain:youtube.kz
 domain:youtube.la
+domain:youtube.li
 domain:youtube.lk
 domain:youtube.lt
 domain:youtube.lu
@@ -1076,6 +1089,7 @@ domain:youtube.ua
 domain:youtube.ug
 domain:youtube.uy
 domain:youtube.vn
+domain:youtubebrandcast.com
 domain:youtubeeducation.com
 domain:youtubefanfest.com
 domain:youtubegaming.com
@@ -1087,6 +1101,8 @@ domain:youtubego.id
 domain:youtubego.in
 domain:youtubekids.com
 domain:youtubemobilesupport.com
+domain:youtubemusic.com
+domain:youtubetv.com
 domain:yt.be
 domain:ytimg.com
 domain:zukunftswerkstatt.de
@@ -1108,6 +1124,7 @@ domain:alt8-mtalk.google.com
 domain:mtalk-dev.google.com
 domain:mtalk-staging.google.com
 domain:mtalk4.google.com
+domain:jnn-pa.googleapis.com
 domain:wide-youtube.l.google.com
 domain:youtube-ui.l.google.com
 domain:youtube.googleapis.com

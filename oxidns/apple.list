@@ -1643,6 +1643,7 @@ domain:client-api.itunes.apple.com
 domain:cma.itunes.apple.com
 domain:communities.apple.com
 domain:configuration.ls.apple.com
+domain:device-config.pcms.apple.com
 domain:discussionschinese.apple.com
 domain:downloaddispatch.itunes.apple.com
 domain:entitlements-edge.itunes.apple.com

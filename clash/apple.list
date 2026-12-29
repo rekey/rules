@@ -1643,6 +1643,7 @@ DOMAIN-SUFFIX,client-api.itunes.apple.com
 DOMAIN-SUFFIX,cma.itunes.apple.com
 DOMAIN-SUFFIX,communities.apple.com
 DOMAIN-SUFFIX,configuration.ls.apple.com
+DOMAIN-SUFFIX,device-config.pcms.apple.com
 DOMAIN-SUFFIX,discussionschinese.apple.com
 DOMAIN-SUFFIX,downloaddispatch.itunes.apple.com
 DOMAIN-SUFFIX,entitlements-edge.itunes.apple.com
