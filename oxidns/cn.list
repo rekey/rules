@@ -173,6 +173,7 @@ domain:cdngslb.com
 domain:cheng.xin
 domain:cloudeagle.cn
 domain:cn-beijing.aliyuncs.com
+domain:cn-beijing.maas.aliyuncs.com
 domain:cn-chengdu.aliyuncs.com
 domain:cn-guangzhou.aliyuncs.com
 domain:cn-hangzhou.aliyuncs.com
@@ -184,6 +185,7 @@ domain:cnzz.com
 domain:cueme.cn
 domain:damai.cn
 domain:danniao.com
+domain:dashscope.aliyuncs.com
 domain:dayu.com
 domain:ddurl.to
 domain:dfkhgj.com
@@ -12766,6 +12768,10 @@ domain:allptt.com
 domain:allrace.com
 domain:allred.vip
 domain:allsafeip.com
+domain:allsaints.group
+domain:allsaints.site
+domain:allsaints.tv
+domain:allsaintsm.com
 domain:allsaintsmusic.com
 domain:allschool.com
 domain:allschoolcdn.com
@@ -14000,6 +14006,9 @@ domain:aso100.com
 domain:aso114.com
 domain:aso120.com
 domain:asoasm.com
+domain:asofme.com
+domain:asofone.com
+domain:asofone.xyz
 domain:asosde.com
 domain:asosoaiid.com
 domain:asp168.com
@@ -14870,6 +14879,7 @@ domain:baiduwebgame.com
 domain:baiduxiaodai.com
 domain:baiduxiaoshuo.com
 domain:baiduyangguang.org
+domain:baiduyijian.com
 domain:baiduyun.com
 domain:baiduyun.wiki
 domain:baiduyuncdn.com
@@ -20220,6 +20230,7 @@ domain:cddq120.com
 domain:cddscj.com
 domain:cddsgk.com
 domain:cddwlkj.com
+domain:cddyjy.com
 domain:cdeaa.com
 domain:cdedu.com
 domain:cdeledu.com
@@ -20954,6 +20965,7 @@ domain:cgreentown.com
 domain:cgris.net
 domain:cgrpark.com
 domain:cgrzzl.com
+domain:cgsan.com
 domain:cgsec.com
 domain:cgsfusion.com
 domain:cgsoft.net
@@ -27392,6 +27404,7 @@ domain:cyrx.com
 domain:cys.world
 domain:cysq.com
 domain:cystool.com
+domain:cysuo.com
 domain:cyswkj.com
 domain:cyswxa.com
 domain:cysy-cn.com
@@ -30554,6 +30567,7 @@ domain:doubaninfo.com
 domain:doubanio.com
 domain:doubao-dev.com
 domain:doubao.com
+domain:doubao.link
 domain:doubaoapps.com
 domain:doubaocdn.com
 domain:doubaozhidao.com
@@ -57313,6 +57327,7 @@ domain:kdcloud.com
 domain:kdclub.net
 domain:kdcnu.com
 domain:kdf.ink
+domain:kdgalaxy.com
 domain:kdgcsoft.com
 domain:kdhaf.com
 domain:kdhj-edu.net
@@ -73824,6 +73839,7 @@ domain:qianwa.com
 domain:qianwanku.com
 domain:qianwen.com
 domain:qianwenai.com
+domain:qianwenaiapi.com
 domain:qianxiangbank.com
 domain:qianxibj.net
 domain:qianximiye.com
@@ -87210,6 +87226,7 @@ domain:tencentcloudga030.net
 domain:tencentcloudipv6.com
 domain:tencentcloudlab.com
 domain:tencentcloudlive.com
+domain:tencentcloudmaas.com
 domain:tencentcloudmarket.com
 domain:tencentcloudmq.com
 domain:tencentcloudns.com

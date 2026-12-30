@@ -920,9 +920,12 @@ domain:adpl.org.hk
 domain:adporn.cc
 domain:adpornu.xyz
 domain:ads-api.duolingo.com
+domain:ads-api.tiktok.com
 domain:ads-pixiv.net
+domain:ads-sg.tiktok.com
 domain:ads-twitter.com
 domain:ads.sber.ru
+domain:ads.tiktok.com
 domain:ads.viqeo.tv
 domain:ads.yahoo.com
 domain:ads.yandex.ru
@@ -1732,6 +1735,7 @@ domain:analscreen.com
 domain:analtime.org
 domain:analvids.com
 domain:analytics-alv.google.com
+domain:analytics-sg.tiktok.com
 domain:analytics.cloud.unity3d.com
 domain:analytics.facebook.com
 domain:analytics.tiktok.com
@@ -2243,6 +2247,7 @@ domain:applexpo.net
 domain:applezh.com
 domain:applf.com
 domain:applfe.com
+domain:applicationinsights.azure.com
 domain:applicationinsights.io
 domain:applicationinsights.net
 domain:applle.com
@@ -12400,7 +12405,6 @@ domain:imtagram.com
 domain:imtintl.com
 domain:imzog.com
 domain:in-bank.ru
-domain:in.applicationinsights.azure.com
 domain:inaporn.com
 domain:inasian.club
 domain:inbox.ru
@@ -12563,6 +12567,7 @@ domain:instgram.com
 domain:institut-tibetain.org
 domain:instituteofwar.org
 domain:insuyo.xyz
+domain:int-azure-api.net
 domain:intagram.com
 domain:intagrm.com
 domain:intc.com
@@ -16421,6 +16426,7 @@ domain:namethatporn.com
 domain:namethatpornad.com
 domain:namu.wiki
 domain:nan-net.com
+domain:nano.org
 domain:nanopool.org
 domain:nantobank.co.jp
 domain:nanyang.com
@@ -21618,6 +21624,7 @@ domain:starlink.com
 domain:starott.com
 domain:starp2p.com
 domain:starplus.com
+domain:starrails.com
 domain:starship-ent.com
 domain:starsze.icu
 domain:start.com
@@ -23511,6 +23518,7 @@ domain:ustream.tv
 domain:usvimosquito.com
 domain:usvimosquitoproject.com
 domain:utdstc.com
+domain:utopia.cool
 domain:utopianpal.com
 domain:uug22.com
 domain:uug23.com
@@ -24227,6 +24235,7 @@ domain:vmwsalesrewards.com
 domain:vmwservices.com
 domain:vmwxw.com
 domain:vnanchoi.ca
+domain:vneshtbank.ru
 domain:vnet.link
 domain:vnware.net
 domain:voa.gov
@@ -24991,6 +25000,7 @@ domain:wilsoncenter.org
 domain:wimpmusic.com
 domain:windows
 domain:windows-int.net
+domain:windows-ppe.net
 domain:windows.com
 domain:windows.net
 domain:windows.nl
@@ -26746,6 +26756,7 @@ domain:adblogger.vk.ru
 domain:adeventtracker.spotify.com
 domain:adfstat.yandex.ru
 domain:adobeereg.com
+domain:ads-api.twitter.com
 domain:ads-gate.wildberries.ru
 domain:ads-img.mozilla.org
 domain:ads-integration.rustore.ru
@@ -26835,7 +26846,6 @@ domain:courses.myecnu.org
 domain:crl.versign.net
 domain:databank.worldbank.org
 domain:datarouter.apps.netherrealm.com
-domain:dc.applicationinsights.azure.com
 domain:dc.services.visualstudio.com
 domain:deribit.cdn.prismic.io
 domain:deutschewelle.h-cdn.com
@@ -26864,7 +26874,6 @@ domain:informer.yandex.ru
 domain:licdn.cn.cdn20.com
 domain:link.theplatform.com
 domain:live-patreon-marketing.pantheonsite.io
-domain:live.applicationinsights.azure.com
 domain:log.strm.yandex.ru
 domain:loyalnost-adv.ozon.ru
 domain:marketing-info.wildberries.ru
@@ -26956,6 +26965,8 @@ domain:stats.dev.telega.info
 domain:stats.rustore.ru
 domain:stats.telega.info
 domain:stats.vk-portal.net
+domain:stats.wordpress.com
+domain:stats.wp.com
 domain:stdtime.gov.hk
 domain:straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 domain:supercell.helpshift.com

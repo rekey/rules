@@ -463,6 +463,7 @@ DOMAIN-SUFFIX,twttr.net
 DOMAIN-SUFFIX,twvid.com
 DOMAIN-SUFFIX,vine.co
 DOMAIN-SUFFIX,x.com
+DOMAIN-SUFFIX,ads-api.twitter.com
 DOMAIN-SUFFIX,o30969.ingest.us.sentry.io
 IP-CIDR,31.13.24.0/21
 IP-CIDR,31.13.64.0/18

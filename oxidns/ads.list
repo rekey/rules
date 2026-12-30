@@ -92,8 +92,10 @@ domain:adpm.app.qq.com
 domain:ads-api-o.api.leiniao.com
 domain:ads-api-t.my7v.com
 domain:ads-api.duolingo.com
+domain:ads-api.tiktok.com
 domain:ads-o.res.leiniao.com
 domain:ads-pixiv.net
+domain:ads-sg.tiktok.com
 domain:ads-twitter.com
 domain:ads-union.jd.com
 domain:ads-uo.api.leiniao.com
@@ -106,6 +108,7 @@ domain:ads.sber.ru
 domain:ads.service.kugou.com
 domain:ads.sina.com
 domain:ads.sohu.com
+domain:ads.tiktok.com
 domain:ads.trafficjunky.net
 domain:ads.uc.cn
 domain:ads.union.jd.com
@@ -185,7 +188,6 @@ domain:analytics-data.io
 domain:analytics.163.com
 domain:analytics.cloud.unity3d.com
 domain:analytics.facebook.com
-domain:analytics.tiktok.com
 domain:analytics.umetrip.com
 domain:analytics.vk.com
 domain:analytics.vpc.duolingo.com
@@ -209,7 +211,6 @@ domain:appmetrica.yandex.com
 domain:appmetrica.yandex.net
 domain:appmetrica.yandex.ru
 domain:appmetrica.yango.com
-domain:appsflyersdk.com
 domain:apptracer.ru
 domain:ar.umeng.com
 domain:ark.letv.com
@@ -299,7 +300,6 @@ domain:data.mistat.india.xiaomi.com
 domain:data.mistat.intl.xiaomi.com
 domain:data.mistat.rus.xiaomi.com
 domain:data.mistat.xiaomi.com
-domain:datayi.cn
 domain:dc.letv.com
 domain:decide.mixpanel.com
 domain:demdex.net
@@ -353,10 +353,7 @@ domain:g3.letv.com
 domain:gdt.qq.com
 domain:gdtimg.com
 domain:gemini.yahoo.com
-domain:getsentry.com
 domain:gia.jd.com
-domain:gio.ren
-domain:giocdn.com
 domain:gmossp-sp.jp
 domain:go2.global
 domain:google-analytics-cn.com
@@ -383,9 +380,6 @@ domain:googlevads-cn.com
 domain:gozendata.com
 domain:graph-fallback.instagram.com
 domain:graph.instagram.com
-domain:growin.cn
-domain:growingio.cn
-domain:growingio.com
 domain:gs.amplitude.com
 domain:gs.eu.amplitude.com
 domain:guanggaoad.youku.com
@@ -619,16 +613,9 @@ domain:sbeacon.sina.com.cn
 domain:sbermarketing.ru
 domain:sclick.baidu.com
 domain:sdkclick.mobile.sina.cn
-domain:segment.com
-domain:segment.io
-domain:segmenthub.com
-domain:segmentify.com
 domain:sensors.umetrip.com.cn
-domain:sentry-cdn.com
 domain:sentry.d.mi.com
 domain:sentry.d.xiaomi.net
-domain:sentry.dev
-domain:sentry.io
 domain:sentry.music.163.com
 domain:serving-sys.com
 domain:sf3-ttcdn-tos.pstatp.com
@@ -653,7 +640,6 @@ domain:ssp.api.tappx.com
 domain:stat.m.jd.com
 domain:stat.y.qq.com
 domain:stat.youku.com
-domain:static.hotjar.com
 domain:static.javhd.com
 domain:static.sensorsdata.cn
 domain:statis.api.3g.youku.com
@@ -763,6 +749,7 @@ domain:adblogger.vk.com
 domain:adblogger.vk.ru
 domain:adeventtracker.spotify.com
 domain:adfstat.yandex.ru
+domain:ads-api.twitter.com
 domain:ads-gate.wildberries.ru
 domain:ads-img.mozilla.org
 domain:ads-integration.rustore.ru
